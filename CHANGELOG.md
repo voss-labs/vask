@@ -4,7 +4,14 @@ A detailed record of the last 10 commits in `vask`, summarizing what is working,
 
 ---
 
-### Jul 14, 2026 – Draft model swap to keep compose-assist live in production
+### Dec 23, 2026 – Added project changelog
+
+#### Fixes & improvements
+- **Docs (`8df5b6d`):** Added the initial changelog documenting recent releases and changes, and renamed the file to `CHANGELOG.md`.
+
+---
+
+### Jul 14, 2026 (`v1.1.3`) – Draft model swap to keep compose-assist live in production
 
 **Compose-assist draft generation restored with `gemma-sea-lion-v4-27b-it`**
 
@@ -21,7 +28,7 @@ Embeddings (`@cf/baai/bge-m3`) were unaffected and continue to work cleanly.
 
 ---
 
-### May 2–3, 2026 – Public HTTP mirror (`vask-web`), SEO metadata, and same-origin manifest fix
+### May 2–3, 2026 (`v1.1.0`–`v1.1.2`) – Public HTTP mirror (`vask-web`), SEO metadata, and same-origin manifest fix
 
 **`vask-web`: read-only public web mirror for the SSH forum**
 
